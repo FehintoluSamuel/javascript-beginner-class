@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Dice Roller - Number Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎲 Dice Roller</h1>
+            <p>Roll the dice to generate a random number</p>
+        </header>
+
+        <main>
+            <div class="dice-display">
+                <div class="dice" id="dice">
+                    <div class="dice-face">
+                        <span id="number">1</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="roll-btn" id="rollBtn">
+                    🎲 ROLL
+                </button>
+            </div>
+
+            <div class="result-info">
+                <p>Last number: <strong id="lastNumber">-</strong></p>
+                <p>Total rolls: <strong id="rollCount">0</strong></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for learning JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="test.js"></script>
+</body>
+</html>
