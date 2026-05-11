@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Blood Pressure Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bp-container">
+        <!-- Device Background -->
+        <div class="device-body">
+            <!-- Header -->
+            <div class="device-header">
+                <h1 class="device-title">BP Monitor</h1>
+                <div class="device-indicator">
+                    <span class="power-led"></span>
+                    <p>Digital Monitor</p>
+                </div>
+            </div>
+
+            <!-- Main Display Screen -->
+            <div class="display-screen">
+                <!-- LCD Display -->
+                <div class="lcd-display">
+                    <!-- Systolic (Top) -->
+                    <div class="reading systolic-reading">
+                        <div class="digit-display" id="systolicDisplay">---</div>
+                        <div class="label">SYS<br>(mmHg)</div>
+                    </div>
+
+                    <!-- Separator -->
+                    <div class="separator">/</div>
+
+                    <!-- Diastolic (Middle) -->
+                    <div class="reading diastolic-reading">
+                        <div class="digit-display" id="diastolicDisplay">---</div>
+                        <div class="label">DIA<br>(mmHg)</div>
+                    </div>
+
+                    <!-- Pulse (Bottom) -->
+                    <div class="reading pulse-reading">
+                        <div class="digit-display pulse-digit" id="pulseDisplay">--</div>
+                        <div class="label">PULSE<br>(bpm)</div>
+                    </div>
+                </div>
+
+                <!-- Status Indicator -->
+                <div class="status-bar">
+                    <span id="statusText" class="status-text">IDLE</span>
+                    <div class="status-lights">
+                        <span class="light" id="light1"></span>
+                        <span class="light" id="light2"></span>
+                        <span class="light" id="light3"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Control Panel -->
+            <div class="control-panel">
+                <!-- Armband Size Selector -->
+                <div class="control-group">
+                    <label for="armbandSize">Armband:</label>
+                    <select id="armbandSize">
+                        <option value="small">Small</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="large">Large</option>
+                    </select>
+                </div>
+
+                <!-- Start Button -->
+                <button class="start-btn" id="startBtn">
+                    <span class="btn-text">START</span>
+                </button>
+
+                <!-- Stop Button -->
+                <button class="stop-btn" id="stopBtn" disabled>
+                    <span class="btn-text">STOP</span>
+                </button>
+            </div>
+
+            <!-- Memory Section -->
+            <div class="memory-section">
+                <div class="memory-label">Memory</div>
+                <div class="memory-readings">
+                    <div class="memory-item">
+                        <span class="mem-sys" id="mem-sys">---/---</span>
+                        <span class="mem-time" id="mem-time">--:--</span>
+                    </div>
+                    <div class="memory-item" >
+                        <span class="mem-sys" id="mem-dia">---/---</span>
+                        <span class="mem-time" id="mem-time">--:--</span>
+                    </div>
+                    <div class="memory-item">
+                        <span class="mem-sys" id="mem-pul">---/---</span>
+                        <span class="mem-time" id="mem-time">--:--</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Info -->
+            <div class="device-footer">
+                <p>Model: DBP-2024</p>
+                <p>© Digital Health Solutions</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="conditional.js"></script>
+</body>
